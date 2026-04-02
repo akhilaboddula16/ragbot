@@ -13,7 +13,7 @@ from langchain_community.chat_models import ChatOllama
 # 2️⃣ Document Loading
 # -------------------------
 directory_loader = DirectoryLoader(
-    path="data",        # folder containing PDFs
+    path="Data",        # folder containing PDFs
     glob="*.pdf",
     loader_cls=PyPDFLoader
 )
